@@ -1,0 +1,64 @@
+header{
+    height: 15vh;
+    box-shadow: 5px 0px 3px black ;
+}
+header > #nav-top{
+    height: 60%;
+}
+header > #nav-buttom{
+    height: 40%;
+    width: 100%;
+    background-color: rgba(250, 240,240);
+    display: inline-block;
+    padding: 12px;
+}
+.nav > .nav-item{
+    cursor: pointer;
+    padding: 15px 5px;
+    
+}
+.nav > .nav-item:hover{
+    background-color: rgb(235, 235, 235);
+    height: fit-content;
+    display: inline-block;
+    
+
+
+}
+a{
+    text-decoration: none;
+}
+/* Apply to the whole body */
+body {
+    font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* Specifically target your navigation if needed */
+.nav-item a, .offcanvas-title, #nav-buttom {
+    font-family: 'Kantumruy Pro', sans-serif;
+}
+        /* tablet */
+ @media screen and (min-width:577px) and (max-width:992px){
+            .offcanvas{
+                width: 50% !important;
+            }
+            .offcanvas-top{
+                height: 18% !important;
+                width: 100% !important;
+            }
+        }
+/* laptop up  */
+@media screen and (min-width: 993px) {
+    .offcanvas-top{
+        height: 25% !important;
+         width: 100% !important;
+    }
+    
+}
+@media screen and (min-width: 576px) {
+    .offcanvas-top{
+        height: 23% !important;
+        width: 100% !important;
+    }
+    
+}

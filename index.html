@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Zando</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="./style/header.css">
+    <link rel="stylesheet" href="./style/banner.css">
+</head>
+<body>
+    <!-- Header -->
+     <header  class="container-fluid p-0"> 
+         <nav id="nav-top" class="container navbar px-3 p-0 px-lg-0">
+            <!-- menu -->
+             <ul class="nav d-none d-lg-flex ">
+                <li class="nav-item text-dark fw-bold"><a href="">នារី</a>
+                </li>
+
+                <li class="nav-item text-dark fw-bold"><a href="">​បុរស</a>
+                </li>
+
+                <li class="nav-item text-dark fw-bold"><a href="">ក្មេងប្រុស</a>
+                </li>
+
+                <li class="nav-item text-dark fw-bold"><a href="">​ក្មេងស្រី</a>
+                </li>
+               
+             </ul>
+             <!-- logo login and register -->
+            
+              <a href="" class="fs-2 navbar-brand fw-bold m-0 p-0 "> ZANDO </a>
+              <!-- search input -->
+            <div class="navbar d-none d-lg-flex gap-15">
+               <input type="text" placeholder="ស្វែងរក" class="form-control" style="width: 35%;">
+               <!-- Icon -->
+                <i class="bi bi-heart fs-5 "></i>
+                <i class="bi bi-bag fs-5"></i>
+                <!-- Button login and register -->
+                 <button class=" btn btn-primary">ចូលគណនី</button>
+                 <button class=" btn btn-primary">ចុះឈ្មោះ</button>
+
+            </div>
+            <!-- Icon sidebar -->
+             <!-- Trigger -->
+              <div class="d-flex align-item-center gap-3">
+                <i class="bi bi-search fs-4 d-flex d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop"></i>
+                <i class="bi bi-bag fs-4 d-flex d-lg-none"></i>
+            <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidbar">
+                <i class="bi bi-list fs-4 d-flex d-lg-none " ></i>
+            </button>
+            </div>
+           
+            <!-- Model search-->
+             <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop" class="d-flex">Toggle top offcanvas</button>
+
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+         <div class="container">
+           <div class="offcanvas-header pt-5 pb-3 border-bottom border-dark">
+           <input type="text" class="form-control fs-5 ps-0 shadow-none border-0"
+                placeholder="ស្វែងរកទំនិញ">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+         </div>
+      </div>
+  
+</div>
+
+
+<!-- offcanvas -->
+        <div class="offcanvas w-5  offcanvas-start" data-bs-scroll="true" tabindex="-1" id="sidbar" aria-labelledby="offcanvasWithBothOptionsLabel">
+            
+            <div class="offcanvas-header border-bottom " style="height: 9vh;">
+                <h1 class="text-dark fw-bold">ZANDO.</h1>
+                <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body  p-0">
+                <ul class="nav flex-column">
+                    <li class="nav-item py-3"><a href="" class="nav-link text-dark fs-4">
+                        <i class="bi bi-house me-2"></i>Home</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="" class="nav-link text-dark fs-4">About Us</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="" class="nav-link text-dark fs-4">Service</a>
+                    </li>
+                    <li class="nav-item py-3">
+                        <a href="" class="nav-link text-dark fs-4">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+            
+
+         </nav>
+         
+
+         <nav id="nav-buttom" class=" container d-flex align-item-center justify-content-center text-danger fw-bold ">
+            ចំណាយចាប់ពី 40$ ឡើងទៅ FREE សេវាដឹកជញ្ជូន!
+         </nav>
+        
+     </header>
+
+    <!-- Main content -->
+    <main>
+        <!-- Banner -->
+     <div class="container-fluid p-0 vh-100 ">
+         <div id="banner-image" class="container position-relative ">
+            <img src="./assets/image/banner.jpg" class="w-100 h-100 object-fit-cover" alt="banner-iamage">
+        <!--container button--> 
+        <div id="main-btn-shop" class="position-absolute w-100 d-flex justify-content-center pb-4 pb-md-0">
+            <button id="btn-shop" class="btn mx-2 py-2 px-4 text-light border-3 border-light" >SHOP MEN</button>
+            <button id="btn-shop" class="btn mx-2 py-2 px-4 text-light border-3 border-light" >SHOP WOMEN</button>
+            </div>
+         </div>
+    </div>
+    </main>
+
+    <!-- Footer-->
+     <footer></footer>
+
+
+     <!-- Today day 25 from line 138-->
+    
+
+
+    <!--  contact  -->
+    <div class="container-fluid">
+        <h3 class="container row m-auto-0">Contact Us</h3>
+        <!--  main container-->
+          <!-- map -->
+          <div class="col-12 col-md-6 mb-4 ">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4498.749616856988!2d104.88761860666514!3d11.562188194752494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951adb4d4041d%3A0x8a90e729f62ad800!2sETEC%20Center!5e0!3m2!1sen!2skh!4v1771993210708!5m2!1sen!2skh" class="rounded-3 border border-3 border-primary" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+
+          <!-- fisrt page formm   -->
+           <div class="col-12 col-md-6 mb-4 ">
+            <form class="bg-primary rounded-3 p-5 h-100" >
+                <div class-mb-4> 
+                    <input type="text" class="form-control shadow-none fs-5 p-5" placeholder="Your name">
+                </div>
+                <div class-mb-4> 
+                    <input type="text" class="form-control shadow-none fs-5 p-5" placeholder="Email">
+                </div>
+                <div class-mb-4> 
+                    <input type="text" row="5" class="form-control shadow-none fs-5v p-5" placeholder="Your message"  >
+                </div>
+                <div>
+                    <button class="btn btn-primary w-100 btn-lg">Send</button>
+                </div>
+            </form>
+           </div>
+
+    </div>
+
+    <!-- footer -->
+     <footer class="container-fluid p-0">
+            <div class="container row m-auto p-0"></div>
+            <!-- media -->
+             <div class="container row m-auto py-5 p-0"> </div>
+              <div class="col-12 col-md-4">
+                <h2 clas="fw-bold pd-3">Zando Shop</h2>
+              </div>
+
+
+
+
+
+              <div class="col-12 col md-4">
+                <h2 class="fw-bold pb-4">New letter</h2>
+                <p class="m-0 pb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis perspiciatis tempore, harum hic nesciunt quam ipsa quos delectus molestias maxime possimus ipsam nemo doloremque, quidem repellendus! Voluptatum ratione numquam et.
+               </p>
+               <p class="m-0 pb-1">Addrress : Etec center & Khu IT</p>
+              </div>
+
+     </footer>
+
+
+     <!-- info build-->
+      <h5 class="text-center py-4 m-0" style="background-color: white;">Zando shop | Best website to buy clothes | Thank your for using our website </h5>
+</body>
+
+</html>
